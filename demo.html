@@ -26,20 +26,21 @@ footer{color:#b3bbc7;font-size:.95rem;line-height:1.5}
 </style>
 </head>
 <body><main>
-<header><div><small>Gameplay demo &nbsp; / &nbsp; 00:53</small><h1>THE LAST <em>BULLET</em></h1></div><a class="play" href="./">▶ Play game</a></header>
+<header><div><small>Gameplay demo &nbsp; / &nbsp; 00:30</small><h1>THE LAST <em>BULLET</em></h1></div><a class="play" href="./index.html">▶ Play game</a></header>
 <video controls playsinline preload="metadata" poster="./poster.jpg" src="./demo.mp4" aria-label="The Last Bullet gameplay montage with on-screen instructions and instrumental music"></video>
 <nav aria-label="Jump to a chapter">
 <button data-t="0">00:00 Intro</button>
-<button data-t="3.35">00:03 Gems &amp; relays</button>
-<button data-t="10">00:10 Perfect catch</button>
-<button data-t="13.35">00:13 Upgrades</button>
-<button data-t="16.7">00:17 Ricochets</button>
-<button data-t="20">00:20 Swarm</button>
-<button data-t="26.7">00:27 Interceptors</button>
-<button data-t="33.35">00:33 Boss fight</button>
+<button data-t="1.88">00:02 Gems &amp; relays</button>
+<button data-t="5.63">00:06 Perfect catch</button>
+<button data-t="7.51">00:08 Upgrades</button>
+<button data-t="9.38">00:09 Ricochets</button>
+<button data-t="11.26">00:11 Swarm</button>
+<button data-t="15.01">00:15 Interceptors</button>
+<button data-t="18.76">00:19 Boss fight</button>
 </nav>
 <footer><p>Watch the five-stage highlight reel here. To play, use a desktop browser with a keyboard and mouse.</p><a href="./demo.mp4" download="The Last Bullet.mp4">Download MP4</a></footer>
 </main><script>
 const video=document.querySelector('video')
 document.querySelectorAll('button').forEach(b=>b.onclick=()=>{video.currentTime=Number(b.dataset.t);video.play()})
 </script></body></html>
+
