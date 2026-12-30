@@ -1,5 +1,7 @@
 # THE LAST BULLET
 
+[Play in your browser](https://akshaysuroshe.github.io/Last-bullet/) · [Watch the 53-second demo](https://akshaysuroshe.github.io/Last-bullet/demo.html)
+
 Double-click **index.html** in the game folder. Use a desktop browser with WebGL 2, hardware acceleration, a keyboard and a mouse. The file includes the game, so it works offline. Settings and the highest score stay in this browser when local storage is available.
 
 ## First run

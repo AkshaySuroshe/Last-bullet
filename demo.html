@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Bullet • Gameplay demo</title>
+<meta name="description" content="Watch all five stages of The Last Bullet, then play the game free in your desktop browser.">
+<meta property="og:image" content="https://akshaysuroshe.github.io/Last-bullet/poster.jpg">
+<style>
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 75% 0%,#281b10,transparent 55%),#080a0d;color:#f4f2eb;font-family:Arial,sans-serif;margin:0}
+main{max-width:min(1120px,138vh);width:92%;margin:4vh auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+h1{font:italic 1000 clamp(1.4rem,4vw,3.4rem)/1 'Arial Black',Arial;letter-spacing:-.055em;margin:0}
+em,small{color:#ffb721}
+small,button,.play{font:bold clamp(.7rem,1.25vw,.92rem) Consolas,monospace;letter-spacing:.06em;text-transform:uppercase}
+small{display:block;margin-bottom:.4rem}
+video{display:block;background:#000;width:100%;aspect-ratio:16/9;margin:1.5rem 0 1rem}
+a{color:#ffe0a6;white-space:nowrap}
+.play{background:#ffb721;color:#090a0d;padding:1rem 1.4rem;text-decoration:none;clip-path:polygon(0 0,100% 0,100% 77%,94% 100%,0 100%)}
+nav{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#dce2eb;cursor:pointer;border:1px solid #39414a;background:#14191e;padding:.65rem .8rem}
+button:hover,.play:hover,button:focus-visible{background:#ffe6b1;color:black}
+footer{color:#b3bbc7;font-size:.95rem;line-height:1.5}
+@media(max-width:580px){header{align-items:flex-end}.play{padding:.75rem}footer{align-items:start;flex-direction:column;gap:0}}
+</style>
+</head>
+<body><main>
+<header><div><small>Gameplay demo &nbsp; / &nbsp; 00:53</small><h1>THE LAST <em>BULLET</em></h1></div><a class="play" href="./">▶ Play game</a></header>
+<video controls playsinline preload="metadata" poster="./poster.jpg" src="./demo.mp4" aria-label="The Last Bullet gameplay montage with on-screen instructions and instrumental music"></video>
+<nav aria-label="Jump to a chapter">
+<button data-t="0">00:00 Intro</button>
+<button data-t="3.35">00:03 Gems &amp; relays</button>
+<button data-t="10">00:10 Perfect catch</button>
+<button data-t="13.35">00:13 Upgrades</button>
+<button data-t="16.7">00:17 Ricochets</button>
+<button data-t="20">00:20 Swarm</button>
+<button data-t="26.7">00:27 Interceptors</button>
+<button data-t="33.35">00:33 Boss fight</button>
+</nav>
+<footer><p>Watch the five-stage highlight reel here. To play, use a desktop browser with a keyboard and mouse.</p><a href="./demo.mp4" download="The Last Bullet.mp4">Download MP4</a></footer>
+</main><script>
+const video=document.querySelector('video')
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{video.currentTime=Number(b.dataset.t);video.play()})
+</script></body></html>
